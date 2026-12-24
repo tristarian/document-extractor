@@ -74,4 +74,4 @@ test-set/ the accuracy corpus + truth.json + the generated accuracy report
 
 ---
 
-© Vallarian. All rights reserved.
+© Tristarian. All rights reserved.
